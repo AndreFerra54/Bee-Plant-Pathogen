@@ -7,7 +7,7 @@ This repository contains the R script and dataset used to analyse bee communitie
 ## Associated publication
 
 **Title:** *Unshared on the top: strong segregation of pathogen communities between western honey bees and wild bees in a retreating glacier foreland*
-**Authors:** *Andrea Ferrari et al.*
+**Authors:** *Andrea Ferrari, Giovanni Cilia, Matteo Conti, Bao Ngan Tu, Nora Khelidj, Gianalberto Losapio, Carlo Polidori*
 **Journal:** *Oikos*
 **Year:** *2026*
 **DOI:** *Article being published*
